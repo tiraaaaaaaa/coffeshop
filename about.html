@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Kami - Kopi Senja</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'kopi-dark': '#451a03',
+                        'kopi-accent': '#b45309',
+                        'krem-bg': '#fafaf9',
+                        'krem-card': '#f5f5f4',
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['Lato', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-krem-bg text-stone-800 font-sans antialiased">
+
+    <nav class="fixed w-full z-50 bg-krem-bg/90 backdrop-blur-sm border-b border-stone-200 transition-all duration-300">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-serif font-bold text-kopi-dark flex items-center gap-2">
+                ☕ Kopi Senja
+            </a>
+            <div class="hidden md:flex space-x-8 items-center">
+                <a href="index.html" class="text-stone-600 hover:text-kopi-accent font-medium transition">Beranda</a>
+                <a href="about.html" class="text-kopi-accent font-bold font-medium transition">Tentang</a> 
+                <a href="menu.html" class="text-stone-600 hover:text-kopi-accent font-medium transition">Menu</a>
+                <a href="contact.html" class="px-5 py-2 bg-kopi-dark text-white rounded-full hover:bg-kopi-accent transition shadow-md">Kontak</a>
+            </div>
+            <button id="mobile-menu-btn" class="md:hidden text-kopi-dark focus:outline-none">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-stone-100 px-6 py-4 shadow-lg">
+            <a href="index.html" class="block py-2 text-stone-600 hover:text-kopi-accent">Beranda</a>
+            <a href="about.html" class="block py-2 text-kopi-accent font-bold">Tentang</a>
+            <a href="menu.html" class="block py-2 text-stone-600 hover:text-kopi-accent">Menu</a>
+            <a href="contact.html" class="block py-2 mt-2 text-kopi-accent font-bold">Hubungi Kami</a>
+        </div>
+    </nav>
+
+    <header class="bg-kopi-dark text-white pt-32 pb-12 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10" style="background-image: url('https://www.transparenttextures.com/patterns/wood-pattern.png');"></div>
+        
+        <div class="container mx-auto px-6 text-center relative z-10">
+            <h1 class="text-4xl md:text-5xl font-serif font-bold mb-4">Filosofi & Kisah Kami</h1>
+            <p class="text-stone-300 max-w-2xl mx-auto">Lebih dari sekadar kopi, Kopi Senja adalah tentang ruang, cerita, dan kedamaian.</p>
+        </div>
+    </header>
+
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/2 text-center lg:text-left">
+                    <span class="text-kopi-accent font-bold tracking-widest uppercase text-sm mb-2 block">Sejak 2020</span>
+                    <h2 class="text-4xl font-serif font-bold text-kopi-dark mb-6">Lahir dari Kerinduan akan Ketenangan</h2>
+                    <p class="text-lg text-stone-600 mb-6 leading-relaxed">
+                        Kopi Senja didirikan oleh sekelompok sahabat yang lelah akan hiruk pikuk kota. Kami percaya bahwa secangkir kopi yang sempurna harus ditemani oleh suasana yang mendukung. 
+                        Itulah mengapa kedai kami didesain dengan sentuhan rustic, menggunakan kayu daur ulang, dan pencahayaan hangat, menciptakan ruang aman bagi siapa saja.
+                    </p>
+                    <p class="text-lg text-stone-600 italic border-l-4 border-kopi-accent pl-4">
+                        "Setiap biji yang kami pilih memiliki cerita, dan setiap tegukan mengundang Anda untuk membuat cerita baru."
+                    </p>
+                </div>
+                <div class="lg:w-1/2 relative">
+                    <img src="https://picsum.photos/seed/cafeinterior/800/450" 
+                         alt="Suasana Interior Kopi Senja" 
+                         class="rounded-xl shadow-2xl w-full object-cover h-[450px]">
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="py-20 bg-krem-card">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-serif font-bold text-kopi-dark mb-2">Nilai-Nilai Inti Kami</h2>
+                <p class="text-stone-500">Dedikasi kami kepada pelanggan, mitra, dan lingkungan.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center p-6 bg-white rounded-xl shadow-lg border-t-4 border-kopi-accent hover:shadow-xl transition">
+                    <svg class="w-12 h-12 text-kopi-accent mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <h3 class="text-xl font-bold text-kopi-dark mb-3">Biji Lokal Terbaik</h3>
+                    <p class="text-stone-600 text-sm">Kami hanya menggunakan biji kopi pilihan dari petani Indonesia, memastikan kualitas rasa dan mendukung pertanian lokal.</p>
+                </div>
+
+                <div class="text-center p-6 bg-white rounded-xl shadow-lg border-t-4 border-kopi-accent hover:shadow-xl transition">
+                    <svg class="w-12 h-12 text-kopi-accent mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20v-2A7 7 0 005.354 18.143M2 14v6m-2-6h6m-6 0a9 9 0 0118 0"></path></svg>
+                    <h3 class="text-xl font-bold text-kopi-dark mb-3">Ruang Kolaborasi</h3>
+                    <p class="text-stone-600 text-sm">Kopi Senja adalah rumah bagi para kreator, mahasiswa, dan profesional. Kami menyediakan Wi-Fi cepat dan suasana yang kondusif.</p>
+                </div>
+
+                <div class="text-center p-6 bg-white rounded-xl shadow-lg border-t-4 border-kopi-accent hover:shadow-xl transition">
+                    <svg class="w-12 h-12 text-kopi-accent mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10m0 0h2m-2 0h-1m1-4h1m-1 0h-1m1-4h1m-1 0h-1M4 7H3m1-4h18M4 7h16v12a2 2 0 01-2 2H6a2 2 0 01-2-2V7z"></path></svg>
+                    <h3 class="text-xl font-bold text-kopi-dark mb-3">Lingkungan yang Sadar</h3>
+                    <p class="text-stone-600 text-sm">Kami meminimalisir plastik, menggunakan sedotan *reusable*, dan mendaur ulang ampas kopi untuk kompos tanaman.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-stone-900 text-stone-400 py-12 border-t border-stone-800">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div>
+                    <h3 class="text-2xl font-serif font-bold text-white mb-4">Kopi Senja</h3>
+                    <p class="mb-4 text-sm leading-relaxed">Menghadirkan kopi berkualitas dari petani lokal Indonesia, diseduh dengan hati untuk menemani setiap cerita Anda.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="hover:text-kopi-accent transition">Instagram</a>
+                        <a href="#" class="hover:text-kopi-accent transition">Twitter</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4 uppercase tracking-wider text-sm">Tautan</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="index.html" class="hover:text-kopi-accent transition">Beranda</a></li>
+                        <li><a href="menu.html" class="hover:text-kopi-accent transition">Menu Kami</a></li>
+                        <li><a href="about.html" class="hover:text-kopi-accent transition">Tentang Kami</a></li>
+                        <li><a href="contact.html" class="hover:text-kopi-accent transition">Lokasi & Kontak</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4 uppercase tracking-wider text-sm">Kunjungi Kami</h4>
+                    <p class="text-sm mb-2">Jl. Melati No. 45, Kota Baru</p>
+                    <p class="text-sm mb-2">Semarang, Jawa Tengah</p>
+                    <p class="text-sm mt-4 text-kopi-accent font-bold">Buka Setiap Hari</p>
+                    <p class="text-sm">08:00 - 22:00 WIB</p>
+                </div>
+            </div>
+            <div class="border-t border-stone-800 mt-12 pt-8 text-center text-xs">
+                <p>&copy; 2025 Kopi Senja. Dibuat untuk Tugas Kelompok Tailwind CSS.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html>
