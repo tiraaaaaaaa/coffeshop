@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kopi Senja - Temukan Ketenangan</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'kopi-dark': '#451a03',   /* Amber 950 */
+                        'kopi-accent': '#b45309', /* Amber 700 */
+                        'krem-bg': '#fafaf9',     /* Stone 50 */
+                        'krem-card': '#f5f5f4',   /* Stone 100 */
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['Lato', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-krem-bg text-stone-800 font-sans antialiased">
+
+    <nav class="fixed w-full z-50 bg-krem-bg/90 backdrop-blur-sm border-b border-stone-200 transition-all duration-300" id="navbar">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-serif font-bold text-kopi-dark flex items-center gap-2">
+                ☕ Kopi Senja
+            </a>
+
+            <div class="hidden md:flex space-x-8 items-center">
+                <a href="index.html" class="text-stone-600 hover:text-kopi-accent font-medium transition">Beranda</a>
+                <a href="about.html" class="text-stone-600 hover:text-kopi-accent font-medium transition">Tentang</a>
+                <a href="menu.html" class="text-stone-600 hover:text-kopi-accent font-medium transition">Menu</a>
+                <a href="contact.html" class="px-5 py-2 bg-kopi-dark text-white rounded-full hover:bg-kopi-accent transition shadow-md">Kontak</a>
+            </div>
+
+            <button id="mobile-menu-btn" class="md:hidden text-kopi-dark focus:outline-none">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-stone-100 px-6 py-4 shadow-lg">
+            <a href="index.html" class="block py-2 text-stone-600 hover:text-kopi-accent">Beranda</a>
+            <a href="about.html" class="block py-2 text-stone-600 hover:text-kopi-accent">Tentang</a>
+            <a href="menu.html" class="block py-2 text-stone-600 hover:text-kopi-accent">Menu</a>
+            <a href="contact.html" class="block py-2 mt-2 text-kopi-accent font-bold">Hubungi Kami</a>
+        </div>
+    </nav>
+
+    <header class="relative pt-24 pb-12 lg:pt-32 lg:pb-24 overflow-hidden">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col-reverse lg:flex-row items-center gap-12">
+                <div class="lg:w-1/2 text-center lg:text-left">
+                    <span class="text-kopi-accent font-bold tracking-widest uppercase text-sm mb-2 block">Authentic Coffee Roastery</span>
+                    <h1 class="text-5xl lg:text-6xl font-serif font-bold text-kopi-dark leading-tight mb-6">
+                        Secangkir Ketenangan di Tengah Kota
+                    </h1>
+                    <p class="text-lg text-stone-600 mb-8 leading-relaxed">
+                        Nikmati racikan biji kopi lokal terbaik dengan suasana rustic yang hangat. 
+                        Tempat terbaik untuk berdiskusi, bekerja, atau sekadar melamun.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <a href="menu.html" class="px-8 py-3 bg-kopi-accent text-white rounded-full hover:bg-kopi-dark transition shadow-lg text-center">
+                            Lihat Menu
+                        </a>
+                        <a href="about.html" class="px-8 py-3 border-2 border-kopi-dark text-kopi-dark rounded-full hover:bg-kopi-dark hover:text-white transition text-center">
+                            Tentang Kami
+                        </a>
+                    </div>
+                </div>
+                <div class="lg:w-1/2 relative">
+                    <div class="absolute inset-0 bg-kopi-accent rounded-tl-[4rem] rounded-br-[4rem] rotate-3 opacity-20"></div>
+                    <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=800&q=80" 
+                         alt="Interior Kopi Senja" 
+                         class="relative rounded-tl-[4rem] rounded-br-[4rem] shadow-2xl w-full object-cover h-[400px] lg:h-[500px] transform hover:scale-[1.02] transition duration-500">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-serif font-bold text-kopi-dark mb-4">Favorit Pelanggan</h2>
+                <div class="w-24 h-1 bg-kopi-accent mx-auto rounded"></div>
+                <p class="text-stone-500 mt-4">Pilihan terbaik minggu ini yang wajib kamu coba.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-krem-card rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition duration-300 group">
+                    <div class="overflow-hidden h-64">
+                        <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=600&q=80" 
+                             alt="Latte Art" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-center mb-2">
+                            <h3 class="text-xl font-bold text-stone-800">Senja Latte</h3>
+                            <span class="text-kopi-accent font-bold">28k</span>
+                        </div>
+                        <p class="text-stone-600 text-sm mb-4">Espresso house blend dengan susu creamy dan sentuhan gula aren organik.</p>
+                    </div>
+                </div>
+
+                <div class="bg-krem-card rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition duration-300 group">
+                    <div class="overflow-hidden h-64">
+                        <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=600&q=80" 
+                             alt="Manual Brew" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-center mb-2">
+                            <h3 class="text-xl font-bold text-stone-800">V60 Gayo</h3>
+                            <span class="text-kopi-accent font-bold">32k</span>
+                        </div>
+                        <p class="text-stone-600 text-sm mb-4">Manual brew dengan biji kopi Aceh Gayo. Notes: Fruity, low acidity.</p>
+                    </div>
+                </div>
+
+                <div class="bg-krem-card rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition duration-300 group">
+                    <div class="overflow-hidden h-64">
+                        <img src="https://images.unsplash.com/photo-1559305616-3f99cd43e353?auto=format&fit=crop&w=600&q=80" 
+                             alt="Croissant" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-center mb-2">
+                            <h3 class="text-xl font-bold text-stone-800">Butter Croissant</h3>
+                            <span class="text-kopi-accent font-bold">22k</span>
+                        </div>
+                        <p class="text-stone-600 text-sm mb-4">Pastry renyah yang dipanggang setiap pagi. Pasangan sempurna untuk kopi.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="menu.html" class="inline-block border-b-2 border-kopi-dark text-kopi-dark font-bold hover:text-kopi-accent hover:border-kopi-accent transition pb-1">
+                    Lihat Menu Lengkap &rarr;
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-krem-bg">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-10">
+                <div>
+                    <h2 class="text-3xl font-serif font-bold text-kopi-dark">Sudut Cerita</h2>
+                    <p class="text-stone-500 mt-2">Abadikan momen bahagiamu di Kopi Senja.</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=400&q=80" 
+                     class="w-full h-64 object-cover rounded-lg hover:opacity-80 transition cursor-pointer">
+                <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=400&q=80" 
+                     class="w-full h-64 object-cover rounded-lg hover:opacity-80 transition cursor-pointer">
+                <img src="https://images.unsplash.com/photo-1529390674743-34a9b422090a?auto=format&fit=crop&w=400&q=80" 
+                     class="w-full h-64 object-cover rounded-lg hover:opacity-80 transition cursor-pointer">
+                <img src="https://images.unsplash.com/photo-1507133750069-69d3cdad563a?auto=format&fit=crop&w=400&q=80" 
+                     class="w-full h-64 object-cover rounded-lg hover:opacity-80 transition cursor-pointer">
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-kopi-dark text-white relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none" 
+             style="background-image: url('https://www.transparenttextures.com/patterns/wood-pattern.png');">
+        </div>
+        <div class="container mx-auto px-6 text-center relative z-10">
+            <svg class="w-12 h-12 text-kopi-accent mx-auto mb-6 opacity-50" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M14.017 21L14.017 18C14.017 16.896 14.687 16.13 15.638 16.13C16.589 16.13 17.26 16.896 17.26 18V21H20.195V15.269C20.195 14.165 19.255 13 17.755 13C16.255 13 15.315 14.165 15.315 15.269V16.715C14.274 16.179 13.591 15.095 13.591 13.84C13.591 12.291 14.848 11.035 16.397 11.035C17.947 11.035 19.204 12.291 19.204 13.84H22.139C22.139 10.665 19.565 8.09 16.397 8.09C13.229 8.09 10.655 10.665 10.655 13.84C10.655 16.123 12.005 18.097 14.017 19.13V21ZM7.149 21L7.149 18C7.149 16.896 7.819 16.13 8.77 16.13C9.72 16.13 10.391 16.896 10.391 18V21H13.326V15.269C13.326 14.165 12.385 13 10.885 13C9.385 13 8.445 14.165 8.445 15.269V16.715C7.404 16.179 6.721 15.095 6.721 13.84C6.721 12.291 7.978 11.035 9.527 11.035C11.077 11.035 12.334 12.291 12.334 13.84H15.269C15.269 10.665 12.695 8.09 9.527 8.09C6.359 8.09 3.785 10.665 3.785 13.84C3.785 16.123 5.135 18.097 7.149 19.13V21Z"/>
+            </svg>
+            <blockquote class="text-xl md:text-2xl font-serif italic leading-relaxed mb-8">
+                "Tempat yang sempurna untuk melarikan diri dari hiruk pikuk. Kopinya enak, suasananya tenang, dan playlist lagunya selalu pas."
+            </blockquote>
+            <cite class="font-bold text-kopi-accent not-italic">— Andi Prasetyo, Freelancer</cite>
+        </div>
+    </section>
+
+    <footer class="bg-stone-900 text-stone-400 py-12 border-t border-stone-800">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div>
+                    <h3 class="text-2xl font-serif font-bold text-white mb-4">Kopi Senja</h3>
+                    <p class="mb-4 text-sm leading-relaxed">
+                        Menghadirkan kopi berkualitas dari petani lokal Indonesia, diseduh dengan hati untuk menemani setiap cerita Anda.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="hover:text-kopi-accent transition">Instagram</a>
+                        <a href="#" class="hover:text-kopi-accent transition">Twitter</a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-4 uppercase tracking-wider text-sm">Tautan</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="index.html" class="hover:text-kopi-accent transition">Beranda</a></li>
+                        <li><a href="menu.html" class="hover:text-kopi-accent transition">Menu Kami</a></li>
+                        <li><a href="about.html" class="hover:text-kopi-accent transition">Tentang Kami</a></li>
+                        <li><a href="contact.html" class="hover:text-kopi-accent transition">Lokasi & Kontak</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-4 uppercase tracking-wider text-sm">Kunjungi Kami</h4>
+                    <p class="text-sm mb-2">Jl. Melati No. 45, Kota Baru</p>
+                    <p class="text-sm mb-2">Semarang, Jawa Tengah</p>
+                    <p class="text-sm mt-4 text-kopi-accent font-bold">Buka Setiap Hari</p>
+                    <p class="text-sm">08:00 - 22:00 WIB</p>
+                </div>
+            </div>
+            
+            <div class="border-t border-stone-800 mt-12 pt-8 text-center text-xs">
+                <p>&copy; 2025 Kopi Senja. Dibuat untuk Tugas Kelompok Tailwind CSS.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Script sederhana untuk toggle menu di HP
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html>

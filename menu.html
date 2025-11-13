@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Kami - Kopi Senja</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'kopi-dark': '#451a03',
+                        'kopi-accent': '#b45309',
+                        'krem-bg': '#fafaf9',
+                        'krem-card': '#f5f5f4',
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['Lato', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-krem-bg text-stone-800 font-sans antialiased">
+
+    <nav class="fixed w-full z-50 bg-krem-bg/90 backdrop-blur-sm border-b border-stone-200 transition-all duration-300">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-serif font-bold text-kopi-dark flex items-center gap-2">
+                ☕ Kopi Senja
+            </a>
+            <div class="hidden md:flex space-x-8 items-center">
+                <a href="index.html" class="text-stone-600 hover:text-kopi-accent font-medium transition">Beranda</a>
+                <a href="about.html" class="text-stone-600 hover:text-kopi-accent font-medium transition">Tentang</a>
+                <a href="menu.html" class="text-kopi-accent font-bold font-medium transition">Menu</a> 
+                <a href="contact.html" class="px-5 py-2 bg-kopi-dark text-white rounded-full hover:bg-kopi-accent transition shadow-md">Kontak</a>
+            </div>
+            <button id="mobile-menu-btn" class="md:hidden text-kopi-dark focus:outline-none">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-stone-100 px-6 py-4 shadow-lg">
+            <a href="index.html" class="block py-2 text-stone-600 hover:text-kopi-accent">Beranda</a>
+            <a href="about.html" class="block py-2 text-stone-600 hover:text-kopi-accent">Tentang</a>
+            <a href="menu.html" class="block py-2 text-kopi-accent font-bold">Menu</a>
+            <a href="contact.html" class="block py-2 mt-2 text-kopi-accent font-bold">Hubungi Kami</a>
+        </div>
+    </nav>
+
+    <header class="bg-kopi-dark text-white pt-32 pb-12 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10" style="background-image: url('https://www.transparenttextures.com/patterns/wood-pattern.png');"></div>
+        
+        <div class="container mx-auto px-6 text-center relative z-10">
+            <h1 class="text-4xl md:text-5xl font-serif font-bold mb-4">Daftar Menu</h1>
+            <p class="text-stone-300 max-w-2xl mx-auto">Setiap cangkir dibuat dengan biji kopi pilihan dan dedikasi penuh dari barista kami.</p>
+        </div>
+    </header>
+
+    <section class="py-16 bg-krem-bg">
+        <div class="container mx-auto px-6 max-w-5xl">
+            
+            <div class="mb-16">
+                <div class="flex items-center mb-8">
+                    <h2 class="text-2xl md:text-3xl font-serif font-bold text-kopi-dark mr-4">Signature Coffee</h2>
+                    <div class="flex-grow h-px bg-stone-300"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12"> 
+                    
+                    <div class="bg-krem-card rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition duration-300 group">
+                        <div class="h-48 overflow-hidden">
+                            <img src="https://source.unsplash.com/400x200/?coffee-latte" 
+                                 alt="Kopi Susu Senja" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        </div>
+                        <div class="p-4">
+                            <div class="flex justify-between items-end w-full mb-1">
+                                <h3 class="text-lg font-bold text-stone-800 group-hover:text-kopi-accent transition">
+                                    Kopi Susu Senja <span class="text-xs bg-kopi-accent text-white px-2 py-0.5 rounded-full ml-2 align-middle">Best</span>
+                                </h3>
+                                <div class="flex-grow border-b-2 border-dotted border-stone-300 mx-2 mb-1"></div>
+                                <span class="text-lg font-bold text-kopi-accent">25k</span>
+                            </div>
+                            <p class="text-sm text-stone-500 italic">Espresso, gula aren organik, susu full cream.</p>
+                        </div>
+                    </div>
+
+                    
+                    <div class="bg-krem-card rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition duration-300 group">
+                        <div class="h-48 overflow-hidden">
+                            <img src="https://cliffandpebble.com/cdn/shop/articles/butterscotch_latte_recipe.png?v=1728424675" 
+                                 alt="Butterscotch Latte" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        </div>
+                        <div class="p-4">
+                            <div class="flex justify-between items-end w-full mb-1">
+                                <h3 class="text-lg font-bold text-stone-800 group-hover:text-kopi-accent transition">Butterscotch Latte</h3>
+                                <div class="flex-grow border-b-2 border-dotted border-stone-300 mx-2 mb-1"></div>
+                                <span class="text-lg font-bold text-kopi-accent">28k</span>
+                            </div>
+                            <p class="text-sm text-stone-500 italic">Latte lembut dengan sirup butterscotch homemade.</p>
+                        </div>
+                    </div>
+
+                    
+                    <div class="bg-krem-card rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition duration-300 group">
+                        <div class="h-48 overflow-hidden">
+                            <img src="https://cooktoria.com/wp-content/uploads/2016/02/Caramel-Macchiato-Recipe-sq-1.jpg" 
+                                 alt="Caramel Macchiato" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        </div>
+                        <div class="p-4">
+                            <div class="flex justify-between items-end w-full mb-1">
+                                <h3 class="text-lg font-bold text-stone-800 group-hover:text-kopi-accent transition">Caramel Macchiato</h3>
+                                <div class="flex-grow border-b-2 border-dotted border-stone-300 mx-2 mb-1"></div>
+                                <span class="text-lg font-bold text-kopi-accent">26k</span>
+                            </div>
+                            <p class="text-sm text-stone-500 italic">Macchiato dengan topping foam gula aren.</p>
+                        </div>
+                    </div>
+
+                    
+                    <div class="bg-krem-card rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition duration-300 group">
+                        <div class="h-48 overflow-hidden">
+                            <img src="https://i.lezzet.com.tr/images-800x600/americano-nedir-nasil-yapilir--bs64-a3971d4a-7777-4d74-9fa0-93a4cc3c53da" 
+                                 alt="Americano / Long Black" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        </div>
+                        <div class="p-4">
+                            <div class="flex justify-between items-end w-full mb-1">
+                                <h3 class="text-lg font-bold text-stone-800 group-hover:text-kopi-accent transition">Americano / Long Black</h3>
+                                <div class="flex-grow border-b-2 border-dotted border-stone-300 mx-2 mb-1"></div>
+                                <span class="text-lg font-bold text-kopi-accent">20k</span>
+                            </div>
+                            <p class="text-sm text-stone-500 italic">Double shot espresso dengan air panas (Panas/Dingin).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-16">
+                <div class="flex items-center mb-8">
+                    <h2 class="text-2xl md:text-3xl font-serif font-bold text-kopi-dark mr-4">Manual Brew</h2>
+                    <div class="flex-grow h-px bg-stone-300"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
+                    
+                    <div class="bg-krem-card rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition duration-300 group">
+                        <div class="h-48 overflow-hidden">
+                            <img src="https://source.unsplash.com/400x200/?pour-over-coffee" 
+                                 alt="V60 Gayo" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        </div>
+                        <div class="p-4">
+                            <div class="flex justify-between items-end w-full mb-1">
+                                <h3 class="text-lg font-bold text-stone-800 group-hover:text-kopi-accent transition">V60 Gayo</h3>
+                                <div class="flex-grow border-b-2 border-dotted border-stone-300 mx-2 mb-1"></div>
+                                <span class="text-lg font-bold text-kopi-accent">32k</span>
+                            </div>
+                            <p class="text-sm text-stone-500 italic">Tasting notes: Fruity, Spicy, Clean finish.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-krem-card rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition duration-300 group">
+                        <div class="h-48 overflow-hidden">
+                            <img src="https://source.unsplash.com/400x200/?cold-brew-coffee" 
+                                 alt="Japanese Cold Drip" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        </div>
+                        <div class="p-4">
+                            <div class="flex justify-between items-end w-full mb-1">
+                                <h3 class="text-lg font-bold text-stone-800 group-hover:text-kopi-accent transition">Japanese Cold Drip</h3>
+                                <div class="flex-grow border-b-2 border-dotted border-stone-300 mx-2 mb-1"></div>
+                                <span class="text-lg font-bold text-kopi-accent">35k</span>
+                            </div>
+                            <p class="text-sm text-stone-500 italic">Menyegarkan. Menggunakan biji seasonal.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-16">
+                <div class="flex items-center mb-8">
+                    <h2 class="text-2xl md:text-3xl font-serif font-bold text-kopi-dark mr-4">Non-Coffee & Snacks</h2>
+                    <div class="flex-grow h-px bg-stone-300"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
+                    
+                    <div class="bg-krem-card rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition duration-300 group">
+                        <div class="h-48 overflow-hidden">
+                            <img src="https://source.unsplash.com/400x200/?matcha-latte" 
+                                 alt="Matcha Latte" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        </div>
+                        <div class="p-4">
+                            <div class="flex justify-between items-end w-full mb-1">
+                                <h3 class="text-lg font-bold text-stone-800 group-hover:text-kopi-accent transition">Matcha Latte</h3>
+                                <div class="flex-grow border-b-2 border-dotted border-stone-300 mx-2 mb-1"></div>
+                                <span class="text-lg font-bold text-kopi-accent">28k</span>
+                            </div>
+                            <p class="text-sm text-stone-500 italic">Pure matcha powder import dengan susu.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-krem-card rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition duration-300 group">
+                        <div class="h-48 overflow-hidden">
+                            <img src="https://source.unsplash.com/400x200/?hot-chocolate" 
+                                 alt="Classic Chocolate" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        </div>
+                        <div class="p-4">
+                            <div class="flex justify-between items-end w-full mb-1">
+                                <h3 class="text-lg font-bold text-stone-800 group-hover:text-kopi-accent transition">Classic Chocolate</h3>
+                                <div class="flex-grow border-b-2 border-dotted border-stone-300 mx-2 mb-1"></div>
+                                <span class="text-lg font-bold text-kopi-accent">26k</span>
+                            </div>
+                            <p class="text-sm text-stone-500 italic">Dark chocolate, sedikit manis dan creamy.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-krem-card rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition duration-300 group">
+                        <div class="h-48 overflow-hidden">
+                            <img src="https://source.unsplash.com/400x200/?french-fries" 
+                                 alt="French Fries" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        </div>
+                        <div class="p-4">
+                            <div class="flex justify-between items-end w-full mb-1">
+                                <h3 class="text-lg font-bold text-stone-800 group-hover:text-kopi-accent transition">French Fries</h3>
+                                <div class="flex-grow border-b-2 border-dotted border-stone-300 mx-2 mb-1"></div>
+                                <span class="text-lg font-bold text-kopi-accent">18k</span>
+                            </div>
+                            <p class="text-sm text-stone-500 italic">Kentang goreng renyah dengan bumbu original.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-krem-card rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition duration-300 group">
+                        <div class="h-48 overflow-hidden">
+                            <img src="https://source.unsplash.com/400x200/?indonesian-snack" 
+                                 alt="Cireng Rujak" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        </div>
+                        <div class="p-4">
+                            <div class="flex justify-between items-end w-full mb-1">
+                                <h3 class="text-lg font-bold text-stone-800 group-hover:text-kopi-accent transition">Cireng Rujak</h3>
+                                <div class="flex-grow border-b-2 border-dotted border-stone-300 mx-2 mb-1"></div>
+                                <span class="text-lg font-bold text-kopi-accent">20k</span>
+                            </div>
+                            <p class="text-sm text-stone-500 italic">Camilan lokal favorit dengan bumbu rujak pedas manis.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <button class="bg-stone-200 text-stone-600 px-6 py-3 rounded-lg hover:bg-stone-300 transition text-sm font-bold flex items-center justify-center mx-auto gap-2">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+                    Download Menu (PDF)
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="bg-stone-900 text-stone-400 py-12 border-t border-stone-800">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div>
+                    <h3 class="text-2xl font-serif font-bold text-white mb-4">Kopi Senja</h3>
+                    <p class="mb-4 text-sm leading-relaxed">Menghadirkan kopi berkualitas dari petani lokal Indonesia, diseduh dengan hati untuk menemani setiap cerita Anda.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="hover:text-kopi-accent transition">Instagram</a>
+                        <a href="#" class="hover:text-kopi-accent transition">Twitter</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4 uppercase tracking-wider text-sm">Tautan</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="index.html" class="hover:text-kopi-accent transition">Beranda</a></li>
+                        <li><a href="menu.html" class="hover:text-kopi-accent transition">Menu Kami</a></li>
+                        <li><a href="about.html" class="hover:text-kopi-accent transition">Tentang Kami</a></li>
+                        <li><a href="contact.html" class="hover:text-kopi-accent transition">Lokasi & Kontak</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4 uppercase tracking-wider text-sm">Kunjungi Kami</h4>
+                    <p class="text-sm mb-2">Jl. Melati No. 45, Kota Baru</p>
+                    <p class="text-sm mb-2">Semarang, Jawa Tengah</p>
+                    <p class="text-sm mt-4 text-kopi-accent font-bold">Buka Setiap Hari</p>
+                    <p class="text-sm">08:00 - 22:00 WIB</p>
+                </div>
+            </div>
+            <div class="border-t border-stone-800 mt-12 pt-8 text-center text-xs">
+                <p>© 2025 Kopi Senja. Dibuat untuk Tugas Kelompok Tailwind CSS.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html>
